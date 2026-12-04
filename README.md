@@ -1,16 +1,60 @@
-## Hi there 👋
+# Srashti Arabale
 
-<!--
-**Srashti018/Srashti018** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Computer Science Graduate | Python Developer | Full Stack Developer
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I am a Computer Science and Engineering graduate with an interest in software development, Python programming, web technologies, and data analytics. I enjoy learning new technologies and developing practical solutions to real-world problems.
+
+### About Me
+- 🎓 BE in Computer Science & Engineering – First Class
+- 💻 Interested in software and application development
+- 🐍 Focused on Python programming and full stack development
+- 📊 Exploring data analytics and data visualization
+- 🌱 Continuously learning and improving my technical skills
+- 🎯 Open to entry-level opportunities in the IT industry
+
+### Technical Skills
+
+**Programming Languages**
+- Python
+- SQL
+- JavaScript
+
+**Frontend Development**
+- HTML
+- CSS
+- React.js
+- Tailwind CSS
+
+**Backend Development**
+- Django
+- Python
+
+**Databases**
+- MySQL
+
+**Data Analytics**
+- Pandas
+- Power BI
+- Data Visualization
+
+**Tools & Platforms**
+- Git
+- GitHub
+- VS Code
+
+### Career Interests
+- Python Developer
+- Full Stack Developer
+- Software Developer
+- Data Analyst
+
+### Connect With Me
+- GitHub: https://github.com/Srashti018
+- LinkedIn: Add your LinkedIn profile URL
+- Email: Add your professional email address
+
+---
+
+*Thank you for visiting my profile!*
