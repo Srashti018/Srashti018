@@ -52,8 +52,8 @@ I am a Computer Science and Engineering graduate with an interest in software de
 
 ### Connect With Me
 - GitHub: https://github.com/Srashti018
-- LinkedIn: Add your LinkedIn profile URL
-- Email: Add your professional email address
+- LinkedIn: https://linkedin.com/in/srashti-arabale-04506a29a
+- Email: srashtiarabale1008@gmail.com  
 
 ---
 
